@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <!-- FrameLayout to layer text on top of the background image -->
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            tools:ignore="MissingConstraints">
+            <!-- Background Image -->
+            <ImageView
+                android:id="@+id/backgroundImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_main_banner" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#80000000" />
+            <!-- Overlay welcome text on top of image -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:padding="16dp"
+                android:text="@string/welcome_to_campuslife_your_pocket_guide_to_university_of_waikato"
+                android:textColor="@android:color/white"
+                android:textSize="40sp" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="2"
+        android:background="@color/green">
+
+        <!-- ========================= BUTTON 1: Facilities ========================= -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="@drawable/button_click"
+            android:onClick="onFacilitiesClick">
+            <ImageView
+                android:layout_width="172dp"
+                android:layout_height="139dp"
+                android:src="@drawable/img_btn_facilities" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Facilities"
+                android:textColor="@android:color/white"
+                android:textSize="23sp" />
+        </LinearLayout>
+        <!-- ========================= BUTTON 2: Events ========================= -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="@drawable/button_click"
+            android:onClick="onEventsClick">
+            <ImageView
+                android:layout_width="172dp"
+                android:layout_height="139dp"
+                android:src="@drawable/img_btn_events" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Events"
+                android:textColor="@android:color/white"
+                android:textSize="23sp" />
+        </LinearLayout>
+        <!-- ========================= BUTTON 3: Clubs ========================= -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="@drawable/button_click"
+            android:onClick="onClubsClick">
+            <ImageView
+                android:layout_width="172dp"
+                android:layout_height="132dp"
+                android:src="@drawable/img_btn_clubs" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/clubs"
+                android:textColor="@android:color/white"
+                android:textSize="23sp" />
+        </LinearLayout>
+        <!-- ========================= BUTTON 4: Support ========================= -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="@drawable/button_click"
+            android:onClick="onSupportClick">
+            <ImageView
+                android:layout_width="172dp"
+                android:layout_height="132dp"
+                android:src="@drawable/img_btn_support" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Support"
+                android:textColor="@android:color/white"
+                android:textSize="23sp" />
+        </LinearLayout>
+
+    </GridLayout>
+
+</LinearLayout>

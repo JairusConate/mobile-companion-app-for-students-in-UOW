@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">CampusLife</string>
+    <string name="clubs">Clubs</string>
+    <string name="facilities">Facilities</string>
+    <string name="icon">Icon</string>
+    <string name="welcome_to_campuslife_your_pocket_guide_to_university_of_waikato">Welcome to CampusLife - Your Pocket Guide to University of Waikato</string>
+
+    <string-array name="topic_titles">
+        <item>Facilities</item>
+        <item>Events</item>
+        <item>Clubs</item>
+        <item>Support</item>
+    </string-array>
+
+</resources>
